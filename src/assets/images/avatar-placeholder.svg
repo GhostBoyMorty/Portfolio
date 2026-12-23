@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="Profile photo placeholder">
+  <rect width="300" height="300" rx="150" fill="#5000ca"/>
+  <circle cx="150" cy="115" r="58" fill="#f8f9fa"/>
+  <path d="M55 260c8-55 41-84 95-84s87 29 95 84" fill="#f8f9fa"/>
+  <text x="150" y="285" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="24" font-weight="700">NM</text>
+</svg>
